@@ -21,7 +21,7 @@ A lot of what I build sits around AI agents and LLM applications — testing the
 ## Projects
 
 <p>
-<a href="https://github.com/Ujjawal030206/agent-reliability-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-reliability-engine-dark.svg"><img alt="Agent Reliability Engine — continuous integration for AI agents, 15 adversarial scenarios per run." src="assets/card-agent-reliability-engine-light.svg" width="49%"></picture></a>
+<a href="https://github.com/Ujjawal030206/agent-reliability-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-reliability-engine-dark.svg"><img alt="Agent Reliability Engine — an agent that resolves customer cases in a live store backend and is verified against the database. 23 of 24 trials passed over 12 scenarios with injected failures." src="assets/card-agent-reliability-engine-light.svg" width="49%"></picture></a>
 <a href="https://github.com/Ujjawal030206/civicai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-civicai-dark.svg"><img alt="CivicAI — legal and civic guidance with 4 assistant modes over a 5-domain statute knowledge base." src="assets/card-civicai-light.svg" width="49%"></picture></a>
 <a href="https://github.com/Ujjawal030206/pramaan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pramaan-dark.svg"><img alt="PRAMAAN — hackathon project: an AI advisor for Indian welfare schemes with an NLI entailment gate. 92.3% on a 13-question eval vs 53.8% with an LLM-judged gate." src="assets/card-pramaan-light.svg" width="49%"></picture></a>
 <a href="https://github.com/Ujjawal030206/Flyrank-ML-Internship"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flyrank-dark.svg"><img alt="FlyRank internship — SEO content-refresh scoring over 30,000 production rows, 3 ranking models compared." src="assets/card-flyrank-light.svg" width="49%"></picture></a>
@@ -51,6 +51,7 @@ A lot of what I build sits around AI agents and LLM applications — testing the
 
 ## Achievements
 
+- **Tech Zephyr 4.0, IIT Bhubaneswar** — Grand Finalist (Agentic AI track), finale on 31 Oct 2026
 - **Hack Hatch 2025, IIIT Delhi** — top 100 of 2,500+ participants (about the top 4%)
 - **Hackwise 2026, IIM Indore** — national finalist
 - **HackerRank** — 4-star rating in Java (data structures and algorithms)
